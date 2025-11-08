@@ -1,0 +1,49 @@
+{
+  "name": "apna-browser",
+  "version": "1.0.0",
+  "description": "Complete Browser Automation Suite with stealth mode, SSL handling, auto-detection, dialogs, console and network monitoring, drag & drop, iframes, mobile emulation, performance metrics, geolocation, downloads, and more.",
+  "license": "MIT",
+  "author": "Also Coder (https://alsocoder.com)",
+  "type": "module",
+  "main": "./index.js",
+  "module": "./index.js",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "lib",
+    "index.js",
+    "README.md"
+  ],
+  "scripts": {
+    "prepublishOnly": "npm run test || echo \"No tests defined\"",
+    "test": "echo \"No automated tests\""
+  },
+  "keywords": [
+    "puppeteer",
+    "browser",
+    "automation",
+    "stealth",
+    "scraping",
+    "apna",
+    "headless",
+    "testing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alsocoders/apna-browser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alsocoders/apna-browser/issues"
+  },
+  "homepage": "https://github.com/alsocoders/apna-browser#readme",
+  "dependencies": {
+    "puppeteer": "^24.29.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
